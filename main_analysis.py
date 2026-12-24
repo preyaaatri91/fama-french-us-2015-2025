@@ -83,7 +83,6 @@ def figure2(f, path):
     for e in EVENTS:
         ax.axvline(pd.Period(e, "M").to_timestamp(), color="grey", ls="--", lw=0.9)
     ax.axhline(0, color="black", lw=0.7)
-    ax.set_title("Figure 2. Cumulative Fama-French-Carhart Factor Returns, US (2015-2025)")
     ax.set_xlabel("Year")
     ax.set_ylabel("Cumulative return (%)")
     ax.set_xlim(cum.index[0], cum.index[-1])
